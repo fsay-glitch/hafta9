@@ -1,0 +1,24 @@
+{
+  "denemeler": [
+    [
+      "topla",
+      "{\"a\": 345, \"b\": 892}"
+    ],
+    [
+      "dosya_sil",
+      "{\"yol\": \"/content\"}"
+    ],
+    [
+      "topla",
+      "{\"a\": 345}"
+    ],
+    [
+      "hava_durumu",
+      "{\"sehir\": \"Ankara\"}"
+    ],
+    [
+      "hafizadan_ara",
+      "{\"sorgu\": \"Reyna can yenileme\"}"
+    ]
+  ]
+}

@@ -1,0 +1,7 @@
+OLLAMA_URL = "http://localhost:11434/v1"
+API_ANAHTARI = "ollama"
+MODEL = "qwen3.5:4b"
+SICAKLIK = 0
+MAX_TOKENS = 300
+ZAMAN_ASIMI = 10
+EN_FAZLA_TUR = 4
